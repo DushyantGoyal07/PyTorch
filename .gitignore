@@ -1,0 +1,10 @@
+Food/pizza_steak_sushi
+data
+data_new
+Cnn_models
+Food_data
+Food101
+models
+__pycache__/
+.ipynb_checkpoints/
+linear_regression_model.pth
